@@ -1,43 +1,51 @@
+<!-- README.md -->
+
 <p align="center">
-  <img src="vibe.svg" width="100%" alt="A blue Turbo Pascal style editor. Plain-language requests are typed in and turn into projects: a floor plan becomes a building, VS on a football page keeps growing, orders move across a CRM board.">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Developer;Python+%7C+Django+%7C+DRF;Vibe+Coding+with+Claude+Code;Machine+Learning+Explorer;NumPy+%7C+Pandas+%7C+Scikit-Learn;Telegram+Bots+Developer;Always+Learning+Something+New" alt="Backend Developer, Python, Django, DRF, vibe coding with Claude Code, machine learning, Telegram bots" />
 </p>
 
-I explain an idea in plain words, argue with the AI until it looks right, and put it online. That is vibe coding, and the screen above is roughly how it goes.
+---
 
-I study Computer Engineering. When I write by hand, it is mostly backend: Python, Django and DRF, PostgreSQL, Telegram bots, and a growing habit of machine learning with NumPy, Pandas and scikit-learn.
+## **About Me**
 
-```pascal
-program VibeCoding;
-begin
-  repeat
-    DescribeTheIdea;
-    LookAtTheResult;
-    if VS.Size < Huge then
-      SayBigger;
-  until PeopleActuallyUseIt;
-  Ship;
-end.
-```
+Studying **Computer Engineering** in university, mainly working on **backend development** and actively exploring **Machine Learning**.
+I build solid backend logic, design APIs, manage databases, and create intelligent data-driven applications.
+I also know **Claude** and **Claude Code** and use them for vibe coding: from an idea in plain words to a working project.
 
-## Things I built
+---
 
-**[TWIN](https://github.com/k-umidov/Twin)** turns construction drawings into a 3D building you can walk through, with sunsets, snow and an earthquake button. Built for the "Most Innovative Idea" 2026 competition.
+## **What I Actually Do**
 
-<a href="https://github.com/k-umidov/Twin"><img src="https://raw.githubusercontent.com/k-umidov/Twin/main/docs/model.jpg" width="100%" alt="A house modelled in TWIN from construction drawings"></a>
+* Build robust backend logic with **Python** & **Django / DRF**
+* Vibe code full projects with **Claude** and **Claude Code**
+* Train ML models and analyze data using **NumPy**, **Pandas**, and **Scikit-Learn**
+* Structure and optimize databases with **SQL** and **PostgreSQL**
+* Create advanced Telegram bots (`aiogram`, `pyTelegramBotAPI`)
+* Automate workflows, write utilities, debug, and refactor code
+* Work with Git, GitHub, Docker, and clean project architecture
 
-**[Level Print CRM](https://github.com/k-umidov/Level-Print-CRM)** follows an order at a Tashkent sign shop from the first call to the finished installation. Russian and Uzbek, no dependencies.
+I don’t try to be everything — just effective and continuously evolving.
 
-**[AI Tutor](https://github.com/k-umidov/AI-project)** reads your lecture files, then refuses to just give you the answer. It asks questions until you find it. [Open it](https://k-umidov.github.io/AI-project/)
+---
 
-**[KamoDefender](https://github.com/k-umidov/KamoDefender)** checks how strong a password is, whether it has leaked, and whether a link smells like phishing. [Open it](https://k-umidov.github.io/KamoDefender/)
+## **Projects**
 
-**Match-day headquarters** (private) keeps fixtures, countdowns and travel expenses for a football crew. Yes, the VS did get bigger.
+* [**TWIN**](https://github.com/k-umidov/Twin): turns construction drawings into a 3D building model
+* [**Level Print CRM**](https://github.com/k-umidov/Level-Print-CRM): CRM for an advertising production company
+* [**AI Tutor**](https://github.com/k-umidov/AI-project): learning assistant that works with your study files
+* [**KamoDefender**](https://github.com/k-umidov/KamoDefender): password and phishing link checker
+* [**Online Store**](https://github.com/k-umidov/online-store): e-commerce site on Django and DRF
 
-## Django and bots
+---
 
-**[Online store](https://github.com/k-umidov/online-store)**: Django, DRF and Stripe checkout.<br>
-**[Food Journey](https://github.com/k-umidov/FoodJourney)**: a Django food diary with photos, comments and cooking videos.<br>
-**[Fitness trainer](https://github.com/k-umidov/Fitnes-Trener)**: an aiogram bot with training plans and calorie maths.<br>
-**[News and money](https://github.com/k-umidov/telegram_bot_news_money)**: a Telegram bot for headlines, weather and exchange rates.
+## **Tools & Technologies**
 
-<sub>Press F10 to ship.</sub>
+**AI Tools:** Claude, Claude Code
+
+**Backend & Tools:** Python, Django, DRF, PostgreSQL, SQLite, Docker, Git, GitHub, VS Code, PyCharm
+
+**Machine Learning & Data Science:** NumPy, Pandas, Scikit-Learn, TensorFlow, Matplotlib
+
+**Telegram Bots & Frontend:** aiogram, pyTelegramBotAPI, HTML, CSS, JavaScript
+
+---
